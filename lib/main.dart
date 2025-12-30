@@ -9,6 +9,15 @@ class MainApp extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    bool isYes = 1 + 1 == 2;
+    String text;
+
+    if (isYes) {
+      text = "Yes";
+    } else {
+      text = "No";
+    }
+
     return MaterialApp(
       title: "Hello World",
       home: Scaffold(
@@ -17,9 +26,16 @@ class MainApp extends StatelessWidget {
           backgroundColor: Colors.deepPurpleAccent,
         ),
         body: Center(
-          child: Text(
-            'Hello World!',
-            style: TextStyle(fontSize: 48, fontWeight: FontWeight.bold),
+          child: Column(
+            mainAxisAlignment: MainAxisAlignment.center,
+            crossAxisAlignment: CrossAxisAlignment.center,
+            children: [
+              Text(
+                'Hello World!',
+                style: TextStyle(fontSize: 48, fontWeight: FontWeight.bold),
+              ),
+              Text('Is 1 + 1 = 2? $text', style: TextStyle(fontSize: 24)),
+            ],
           ),
         ),
       ),
