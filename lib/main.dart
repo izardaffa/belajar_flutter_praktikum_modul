@@ -25,16 +25,60 @@ class MainApp extends StatelessWidget {
           title: Text("My Flutter App", style: TextStyle(color: Colors.white)),
           backgroundColor: Colors.deepPurpleAccent,
         ),
-        body: Center(
-          child: Column(
-            mainAxisAlignment: MainAxisAlignment.center,
-            crossAxisAlignment: CrossAxisAlignment.center,
+        body: Padding(
+          padding: EdgeInsetsGeometry.all(20),
+          child: Table(
+            border: TableBorder.all(color: Colors.black),
             children: [
-              Text(
-                'Hello World!',
-                style: TextStyle(fontSize: 48, fontWeight: FontWeight.bold),
+              TableRow(children: [Text('No'), Text('Title'), Text('Image')]),
+              TableRow(
+                children: [
+                  Text('1'),
+                  Text('Portofolio Tailwind'),
+                  Image(
+                    image: AssetImage("assets/projects/project_01.png"),
+                    width: 100,
+                    height: 100,
+                    fit: BoxFit.cover,
+                  ),
+                ],
               ),
-              Text('Is 1 + 1 = 2? $text', style: TextStyle(fontSize: 24)),
+              TableRow(
+                children: [
+                  Text('2'),
+                  Text('Toko Buku'),
+                  Image(
+                    image: AssetImage("assets/projects/project_02.png"),
+                    width: 100,
+                    height: 100,
+                    fit: BoxFit.cover,
+                  ),
+                ],
+              ),
+              TableRow(
+                children: [
+                  Text('3'),
+                  Text('Race Game'),
+                  Image(
+                    image: AssetImage("assets/projects/project_03.png"),
+                    width: 100,
+                    height: 100,
+                    fit: BoxFit.cover,
+                  ),
+                ],
+              ),
+              TableRow(
+                children: [
+                  Text('4'),
+                  Text('Mp Runner'),
+                  Image(
+                    image: AssetImage("assets/projects/project_04.png"),
+                    width: 100,
+                    height: 100,
+                    fit: BoxFit.cover,
+                  ),
+                ],
+              ),
             ],
           ),
         ),
